@@ -24,9 +24,9 @@ those fields. Keep existing lesson filenames if their public URLs are already
 in use. Use Markdown image links for new figures. If you use raw HTML for
 an image, add its path to `project.resources` in `_quarto.yml`.
 
-K-space and MRI contrast use bundled snapshots in `lab-apps/`. To update
-a simulator, copy its updated static build into the corresponding folder.
-The quantitative MRI brief links to its existing student-access site.
+The practical briefs use the public URLs of the K-space, MRI contrast,
+gadolinium phantom, and quantitative MRI labs. Publish simulator updates
+from the respective lab project.
 
 ## Preview on your Mac
 
