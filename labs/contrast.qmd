@@ -6,4 +6,14 @@ toc: false
 
 Compare tissue contrast across acquisitions. Change one sequence parameter at a time and use the images to explain the resulting signal differences.
 
-<a class="btn btn-primary" href="../lab-apps/contrast/index.html">Launch the MRI contrast lab</a>
+## Simple contrast simulator
+
+[Open the simple contrast simulator in a full page](https://mriphysics.github.io/mri-contrast-lab/)
+
+<iframe src="https://mriphysics.github.io/mri-contrast-lab/" title="Simple MRI contrast simulator" style="width: 100%; height: 80vh; min-height: 560px; border: 1px solid #ddd;" loading="lazy"></iframe>
+
+## Gadolinium phantom simulator
+
+For the master's Practical Medical Imaging module, enter the T1 and T2 values for the ilumr phantom compartments and explore how changing the sequence settings affects their relative brightness.
+
+<a class="btn btn-primary" href="https://mriphysics.github.io/mri-contrast-lab/gd-phantom/">Open the gadolinium phantom simulator</a>
