@@ -4,8 +4,14 @@ description: "Fit signal models to MRI measurements and assess the resulting par
 toc: false
 ---
 
-Explore how inversion time and echo time affect the signal, then use model fits and residuals to assess the quality of quantitative maps.
+## Undergraduate lab
 
-This practical requires the access provided with the 6CCYB020 module.
+Explore how inversion time and echo time affect the signal, then fit T1 and T2 relaxation models.
 
-[Open the quantitative MRI lab](https://quantitative-mri-lab.shaihan-malik.chatgpt.site){.btn .btn-primary}
+[Open the undergraduate quantitative MRI lab](https://mriphysics.github.io/qmri-lab/){.btn .btn-primary}
+
+## Advanced lab
+
+Compare model fits and examine residuals and quantitative maps.
+
+[Open the advanced quantitative MRI lab](https://mriphysics.github.io/qmri-lab/advanced/){.btn .btn-primary}
