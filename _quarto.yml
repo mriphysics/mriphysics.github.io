@@ -7,7 +7,6 @@ project:
     - teaching-*.qmd
     - labs/*.qmd
   resources:
-    - "lab-apps/**"
     - "images/Bloch_Bconst_lab.gif"
     - "images/Bloch_Bminus_lab.gif"
     - "images/Bloch_Bminus_rot.gif"
